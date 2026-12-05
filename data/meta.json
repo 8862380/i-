@@ -1,12 +1,12 @@
 {
-  "generatedAt": 1796493146045,
-  "generatedAtText": "2026-12-05T17:52:26.045Z",
+  "generatedAt": 1796515012867,
+  "generatedAtText": "2026-12-05T23:56:52.867Z",
   "days": 7,
-  "count": 899,
+  "count": 922,
   "adapter": "http（8 个源）",
   "adapterDesc": "多源拉取：B站热门视频 + B站全站排行 + B站最新投稿 + B站·知识科技最新 + B站·游戏最新 + B站·舞蹈最新 + B站·时尚最新 + B站·资讯最新",
   "configSource": "config.all.json",
-  "lastPollAt": 1796493123112,
+  "lastPollAt": 1796514986573,
   "lastOk": true,
   "lastError": "",
   "minDay": "2026-11-30",
@@ -15,12 +15,12 @@
     {
       "platform": "douyin",
       "count": 50,
-      "capturedAt": 1796493123112
+      "capturedAt": 1796514986573
     },
     {
       "platform": "kuaishou",
-      "count": 47,
-      "capturedAt": 1796493123112
+      "count": 48,
+      "capturedAt": 1796514986573
     }
   ],
   "trendDays": [
